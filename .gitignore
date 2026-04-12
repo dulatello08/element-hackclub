@@ -11,6 +11,13 @@ node_modules
 dist
 dist-ssr
 *.local
+.tmp_stitch
+.env
+.env.*
+!.env.example
+coverage
+.turbo
+.cache
 
 # Editor directories and files
 .vscode/*

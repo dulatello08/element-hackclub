@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:backend": "yarn --cwd backend start:dev",
     "build": "tsc && vite build",
+    "build:backend": "yarn --cwd backend build",
     "preview": "vite preview"
   },
   "dependencies": {

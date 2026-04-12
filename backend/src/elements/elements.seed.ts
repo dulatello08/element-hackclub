@@ -1,0 +1,58 @@
+import type { ElementRecord } from './elements.types'
+
+export const ELEMENTS_SEED: ElementRecord[] = [
+  {
+    id: 'elm-001',
+    slug: 'packet-framing-parser',
+    title: 'Packet Framing Parser',
+    track: 'software',
+    difficulty: 'starter',
+    summary: 'Decode and validate framed telemetry packets against canonical fixtures.',
+    shipChecklist: ['Public repository', 'Harness pass', 'Parser test coverage'],
+  },
+  {
+    id: 'elm-002',
+    slug: 'telemetry-queue-worker',
+    title: 'Telemetry Queue Worker',
+    track: 'software',
+    difficulty: 'standard',
+    summary: 'Implement queue flush, retry, and drop policy for telemetry egress.',
+    shipChecklist: ['Public repository', 'CI pass', 'Deployment demo'],
+  },
+  {
+    id: 'elm-003',
+    slug: 'spi-sensor-driver',
+    title: 'SPI Sensor Driver',
+    track: 'firmware',
+    difficulty: 'starter',
+    summary: 'Read and write fixed sensor registers with documented command sequencing.',
+    shipChecklist: ['Public repository', 'Harness pass', 'Hardware log output'],
+  },
+  {
+    id: 'elm-004',
+    slug: 'uart-bridge-task',
+    title: 'UART Bridge Task',
+    track: 'firmware',
+    difficulty: 'standard',
+    summary: 'Bridge host packets to board transport while preserving framing guarantees.',
+    shipChecklist: ['Public repository', 'CI pass', 'Integration test proof'],
+  },
+  {
+    id: 'elm-005',
+    slug: 'fetch-stage-if-controller',
+    title: 'Fetch Stage (IF) Controller',
+    track: 'hardware',
+    difficulty: 'standard',
+    summary: 'Drive PC update, redirect handling, and instruction memory request signaling.',
+    shipChecklist: ['Public repository', 'Waveform evidence', 'CI pass'],
+  },
+  {
+    id: 'elm-006',
+    slug: 'branch-target-select',
+    title: 'Branch Target Select',
+    track: 'hardware',
+    difficulty: 'standard',
+    summary: 'Select next PC target for sequential execution and redirects.',
+    shipChecklist: ['Public repository', 'Harness pass', 'Verification notes'],
+  },
+]

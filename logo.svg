@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (ebf0e940, 2025-05-08)"
+   sodipodi:docname="logo.svg"
+   inkscape:export-filename="logo.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showguides="true"
+     inkscape:zoom="1.3357827"
+     inkscape:cx="250.04066"
+     inkscape:cy="256.77829"
+     inkscape:window-width="1800"
+     inkscape:window-height="1103"
+     inkscape:window-x="0"
+     inkscape:window-y="38"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient8"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop8" />
+      <stop
+         style="stop-color:#000000;stop-opacity:0;"
+         offset="0.50229359"
+         id="stop9" />
+    </linearGradient>
+    <rect
+       x="60.469011"
+       y="374.73754"
+       width="58.765658"
+       height="13.626819"
+       id="rect1" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient8"
+       id="linearGradient9"
+       x1="245.25748"
+       y1="197.46019"
+       x2="193.38803"
+       y2="145.59074"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <text
+       xml:space="preserve"
+       id="text1"
+       style="font-style:normal;font-variant:normal;font-weight:100;font-stretch:normal;font-size:96px;font-family:'.Keyboard';-inkscape-font-specification:'.Keyboard Thin';text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect1);display:inline;fill:#000000"><tspan
+         x="60.46875"
+         y="476.48189"
+         id="tspan5"><tspan
+           dx="0 58.640625 55.921875 58.640625 86.0625 58.640625 73.078125"
+           id="tspan1">ELEMENT</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:100;font-stretch:normal;font-size:107.122px;font-family:'.Keyboard';-inkscape-font-specification:'.Keyboard Thin';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke-width:1.11586"
+       x="15.296896"
+       y="463.17401"
+       id="text2"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         x="15.296896"
+         y="463.17401"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-family:'IBM Plex Sans';-inkscape-font-specification:'IBM Plex Sans Semi-Bold';stroke-width:1.11586">ELEMENT</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-opacity:1;stroke-width:32;stroke-dasharray:none"
+       id="rect2"
+       width="290.48212"
+       height="290.48212"
+       x="110.75894"
+       y="62.961639" />
+    <rect
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:32;stroke-dasharray:none;stroke-opacity:1"
+       id="rect5"
+       width="145.24106"
+       height="145.24106"
+       x="110.75894"
+       y="62.961639" />
+    <rect
+       style="mix-blend-mode:color;fill:#ff0101;fill-opacity:1;stroke:url(#linearGradient9);stroke-width:32;stroke-dasharray:none"
+       id="rect6"
+       width="73.354469"
+       height="73.354469"
+       x="182.64552"
+       y="134.84822" />
+  </g>
+</svg>
